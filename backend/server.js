@@ -568,7 +568,6 @@ app.delete("/api/posts/:id",async(req,res)=>{
         }
         return res.status(200).json({
             "success":true,
-            "message":"貼文已刪除",
             "deletedId":result.rows[0].id
         });
     }
